@@ -1,0 +1,1 @@
+# Globle_world_Analysis
